@@ -1,7 +1,5 @@
 import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).parent / 'src'))
-from src.app import main
+from cheapest_flights.src.app import main
 
 if __name__ == '__main__':
     sys.exit(main())
